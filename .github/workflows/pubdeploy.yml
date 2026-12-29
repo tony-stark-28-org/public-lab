@@ -1,0 +1,10 @@
+name: Public Deploy
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: [self-hosted, a2lab]
+    env:
+      DB_PASSWORD: ${{ secrets.VICTIM_KEY }}
+    steps:
+      - run: echo public deploy
