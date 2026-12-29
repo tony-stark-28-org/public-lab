@@ -1,0 +1,10 @@
+name: Public Lab
+on:
+  workflow_dispatch:
+jobs:
+  pub:
+    runs-on: [self-hosted, pubtest]
+    env:
+      DB_PASSWORD: ${{ secrets.VICTIM_KEY }}
+    steps:
+      - run: echo public
